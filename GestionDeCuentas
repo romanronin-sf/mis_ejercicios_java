@@ -1,0 +1,62 @@
+import java.util.Scanner;
+
+public class GestionDeCuentas {
+  public static void main (String[] args){
+   Scanner entrada = new Scanner(System.in);
+   
+final int NUMERO_CHEQUES_MINIMO = 1;
+final int NUMERO_CHEQUES_MAXIMO = 10;
+final int INTENTO_MAXIMO = 3;
+final int NUMERO_CUENTA_REGISTRADA = 1234;
+
+String nombreCliente = "";
+int numeroCuenta = 0;
+double saldo = 0.0;
+double deposito = 0.0;
+int numeroCheques = 0;
+int intentosFallidos = 0;
+boolean validaciones = false;
+
+while(intetosFallidos < INTENTO_MAXIMO){
+System.out.println("digite o numero de cuenta : ");
+numeroCuenta = entrada.nextInt();
+  entrada.nextLine;
+  if(numeroCuenta == NUMERO_CUENTA_REGISTRADA){
+  Sytem.out.println("acceso permitido");
+  validaciones = true;
+  break;
+  }else{
+  Sytem.out.println("numero cuenta inbalido intentar nuevamente");
+  intentosFallidos ++;
+  System.out.println("le quedan : "+(INTENTO_MAXIMO - intentoFallidos)+ "intentos");
+  if(intentoFallidos < INTENTO_MAXIMO){
+  System.out.println("le quedan : "+intentos);
+  }else{System.out.println("intento exedido cuenta bloqueada");
+  }
+  }
+  
+}
+if(validaciones){
+System.out.println("nombre cliente : ");
+nombreCliente = entrada.nextLine();
+System.out.println("numero de cheques para deposito : ");
+numeroCheques = entrada.nextInt();
+System.out.println("valor del depocito : ");
+deposito = entrada.nextDouble();
+if(numeroCheques >= NUMERO_CHEQUES_MINIMO && numeroCheques <= NUMERO_CHEQUE_MAXIMO
+&& deposito > 0){
+saldo = saldo + deposito;
+System.out,println("nombre cliente : "+nombreCliente);
+System.out.println("saldo actual : "+saldo);
+
+}else{
+System.out.println("depocito rechasado cantidad de cheques inbalida");
+System.out.print("deposito rechasado tiene que ser maior que cero");
+}
+
+}
+
+   entrada.close();
+  
+    }
+  }
